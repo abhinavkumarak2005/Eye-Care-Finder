@@ -1,0 +1,44 @@
+name: eyecarefinder
+description: A Flutter app to find eye care stores.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State Management
+  flutter_riverpod: ^2.4.9
+  # Map Rendering
+  flutter_map: ^6.0.0
+  latlong2: ^0.9.0
+  # Networking & URL Launching
+  http: ^1.1.0
+  url_launcher: ^6.2.2
+  # Location Services
+  geolocator: ^10.1.0
+  # Icons
+  cupertino_icons: ^1.0.2
+  
+  # NEW: Local Database Packages
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
